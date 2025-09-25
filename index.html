@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>npx</title>
+      <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #f7dede;
+    }
+
+    header {
+      background: #ecafaf;
+      color: #fff;
+      padding: 20px 0;
+      text-align: left ;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      float: right;
+
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #960c8a;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .profile {
+      text-align: center;
+    }
+
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #db1eb2;
+      margin-bottom: 15px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      background: #f5bcbc;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(196, 58, 58, 0.1);
+    }
+
+    .projects {
+      display: grid;
+      gap: 10px;
+    }
+
+    .project {
+      background: #d16a6a;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .project img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .project h3 {
+      padding: 20px;
+    }
+
+    .project p {
+      padding: 0 10px 10px;
+      font-size: 14px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+    }
+
+    .contact input, .contact textarea {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      padding: 10px;
+      border: none;
+      background: #5a053e;
+      color: rgb(150, 146, 146);
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact button:hover {
+      background: #91184a;
+    }
+
+    footer {
+      padding: 20px;
+      background: #f3c4c4;
+      color: #0f0f0f;
+      margin-top: 10px;
+    }
+  </style>
+  </head>
+  <body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="profile" class="profile">
+    <img src="552312917_1903046863597730_2246883459384351044_n.jpg" alt="Profile Picture">
+    <h2>Ma Eloisa Royo </h2>
+    <p>BSIT STUDENT </p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+      <p>
+    I am a BSIT student who is passionate about technology and web development.  
+    I enjoy learning new skills and exploring different areas of IT.  
+    My goal is to keep improving my knowledge and become a successful IT professional in the future.
+  </p>
+  </section>
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">Figma</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Project</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="553348263_610714348662695_826159182916297426_n.png" alt="Project 1">
+        <h3>Project One</h3>
+        <p>A Dynamically Reusable Shoe Product</p>
+      </div>
+      <div class="project">
+        <img src="552643972_1058879276188329_158133586733533600_n.png" alt="Project 2">
+        <h3>Project Two</h3>
+        <p>A Portfolio that in a React.js </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Message Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Eloisa&abi All right reserved</p>
+  </footer>
+
+</body>
+</html>
